@@ -12,12 +12,13 @@ and implements a miles reward system for loyal customers.
 - Track customer flight history and generate rewards
 
 ## Technologies Used
-- Java 17
-- Spring Boot
+- Java 21
+- Spring Boot 4
 - Maven
-- REST API
-- Relational Database (MySQL / PostgreSQL)
+- RESTful API
+- Relational Database (MySQL)
+- Spring Data JPA / Hibernate
 - GitHub for version control
 
 ## Repository
-GitHub Repository: https://github.com/your-username/Java-Project
+GitHub Repository: https://github.com/Sunnyvie-ctrl/Airline-Booking-backend
