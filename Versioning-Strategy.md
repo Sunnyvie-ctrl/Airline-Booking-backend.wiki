@@ -445,8 +445,9 @@ git diff --staged
 | Phase 2 | Repository & Service layer |
 | Phase 3 | Controller layer & integration |
 | Phase 4 | Testing & documentation |
-| Phase 5 | Final review & presentation |
-| Phase 6 | Front-end |
+| Phase 5| Front-end |
+| Phase 6 | Final review & presentation |
+
 
 ---
 
