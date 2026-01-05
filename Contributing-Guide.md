@@ -116,6 +116,7 @@ Before contributing, make sure you have:
 2. **Clone** your fork locally:
    ```bash
    git clone https://github.com/YOUR-USERNAME/Airline-Booking-backend.git
+
    cd Airline-Booking-backend
    ```
 3. **Add upstream** remote:
