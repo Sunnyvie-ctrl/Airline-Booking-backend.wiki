@@ -30,50 +30,7 @@ feature/* | Individual features | Contributors (via PR)
 bugfix/* | Bug fixes | Contributors (via PR)
 hotfix/* | Urgent production fixes | Maintainer
 
-<hr style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><h2 style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">Contributors</h2><p style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">See<span class="Apple-converted-space"> </span><a href="Contributors">Contributors</a><span class="Apple-converted-space"> </span>page for the full list of team members and their contributions.</p># Versioning Strategy
-
-This document describes how the KORNN Airline project manages version control, team collaboration, and release processes.
-
-## Table of Contents
-
-- [[Overview](https://github.com/Sunnyvie-ctrl/Airline-Booking-backend/wiki/_new#overview)](#overview)
-- [[Repository Structure](https://github.com/Sunnyvie-ctrl/Airline-Booking-backend/wiki/_new#repository-structure)](#repository-structure)
-- [[Branching Strategy](https://github.com/Sunnyvie-ctrl/Airline-Booking-backend/wiki/_new#branching-strategy)](#branching-strategy)
-- [[Team Work Division](https://github.com/Sunnyvie-ctrl/Airline-Booking-backend/wiki/_new#team-work-division)](#team-work-division)
-- [[Git Workflow](https://github.com/Sunnyvie-ctrl/Airline-Booking-backend/wiki/_new#git-workflow)](#git-workflow)
-- [[Merge Strategy](https://github.com/Sunnyvie-ctrl/Airline-Booking-backend/wiki/_new#merge-strategy)](#merge-strategy)
-- [[Conflict Resolution](https://github.com/Sunnyvie-ctrl/Airline-Booking-backend/wiki/_new#conflict-resolution)](#conflict-resolution)
-- [[Release Process](https://github.com/Sunnyvie-ctrl/Airline-Booking-backend/wiki/_new#release-process)](#release-process)
-- [[Best Practices](https://github.com/Sunnyvie-ctrl/Airline-Booking-backend/wiki/_new#best-practices)](#best-practices)
-
----
-
-## Overview
-
-The KORNN Airline backend is developed by a team of **6 contributors** using Git for version control. We follow a **feature branch workflow** with layer-based work division to minimize merge conflicts.
-
-**Repository:** https://github.com/Sunnyvie-ctrl/Airline-Booking-backend
-
----
-
-## Repository Structure
-
-```
-Airline-Booking-backend/
-├── .gitignore                 # Ignored files
-├── README.md                  # Project overview
-├── pom.xml                    # Maven configuration
-└── src/
-    └── main/
-        └── java/
-            └── com/kornn/airline/
-                ├── model/         # Team A
-                ├── repository/    # Team B
-                ├── service/       # Team B
-                ├── controller/    # Team C
-                ├── dto/           # Team C
-                └── exception/     # Team B/C
-```
+<hr style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><h2 style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">Contributors</h2><p style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">See<span class="Apple-converted-space"> </span><a href="Contributors">Contributors</a><span class="Apple-converted-space"> </span>page for the full list of team members and their contributions.</p>
 
 ---
 
